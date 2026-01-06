@@ -55,12 +55,12 @@
 /* PMIC related configuration */
 #define UTIL_USE_PMIC                     1
 #define UTIL_PMIC_I2C_PORT                UTIL_I2C4
-#define UTIL_PMIC_I2C_SCL_PIN             GPIO_PIN_15
+#define UTIL_PMIC_I2C_SCL_PIN             GPIO_PIN_2
 #define UTIL_PMIC_I2C_SCL_GPIO_PORT       UTIL_GPIOE
-#define UTIL_PMIC_I2C_SCL_AF              GPIO_AF6_I2C4
-#define UTIL_PMIC_I2C_SDA_PIN             GPIO_PIN_9
-#define UTIL_PMIC_I2C_SDA_GPIO_PORT       UTIL_GPIOB
-#define UTIL_PMIC_I2C_SDA_AF              GPIO_AF6_I2C4
+#define UTIL_PMIC_I2C_SCL_AF              GPIO_AF4_I2C4
+#define UTIL_PMIC_I2C_SDA_PIN             GPIO_PIN_8
+#define UTIL_PMIC_I2C_SDA_GPIO_PORT       UTIL_GPIOA
+#define UTIL_PMIC_I2C_SDA_AF              GPIO_AF4_I2C4
 #define UTIL_PMIC_BUCK2_MV                1350
 #define UTIL_PMIC_LDO3_MV                 500
 
